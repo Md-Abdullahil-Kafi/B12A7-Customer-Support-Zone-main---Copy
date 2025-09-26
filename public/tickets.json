@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1001,
+    "title": "Login Issue - Invalid Credentials",
+    "description": "Customer unable to log in even with the correct password.",
+    "customer": "John Smith",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "2024-01-10"
+  },
+  {
+    "id": 1002,
+    "title": "Page Not Loading",
+    "description": "Homepage keeps loading indefinitely for some users.",
+    "customer": "Sarah Johnson",
+    "priority": "MEDIUM PRIORITY",
+    "status": "Open",
+    "createdAt": "2024-01-12"
+  },
+  {
+    "id": 1003,
+    "title": "Order Not Received",
+    "description": "Customer reports not receiving the order placed 2 weeks ago.",
+    "customer": "Michael Brown",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "2024-01-15"
+  },
+  {
+    "id": 1004,
+    "title": "Payment Failed - Card Declined",
+    "description": "Customer’s billing address shows a different city. They updated it but it still displays the old one.",
+    "customer": "Emily Davis",
+    "priority": "LOW PRIORITY",
+    "status": "Open",
+    "createdAt": "2024-01-18"
+  },
+  {
+    "id": 1005,
+    "title": "Bug in Checkout Page",
+    "description": "Discount code field not working during checkout.",
+    "customer": "David Wilson",
+    "priority": "MEDIUM PRIORITY",
+    "status": "Open",
+    "createdAt": "2024-01-19"
+  },
+  {
+    "id": 1006,
+    "title": "Unable to Reset Password",
+    "description": "Password reset email not being delivered to the customer.",
+    "customer": "Laura Miller",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "2024-01-20"
+  },
+  {
+    "id": 1007,
+    "title": "App Crashes on Startup",
+    "description": "Mobile app crashes immediately after opening.",
+    "customer": "James Anderson",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "2024-01-21"
+  },
+  {
+    "id": 1008,
+    "title": "Incorrect Invoice Details",
+    "description": "Invoice shows incorrect tax calculation for the customer.",
+    "customer": "Olivia Martinez",
+    "priority": "LOW PRIORITY",
+    "status": "Open",
+    "createdAt": "2024-01-22"
+  },
+  {
+    "id": 1009,
+    "title": "Delivery Delay",
+    "description": "Customer reports shipping delayed by over a week.",
+    "customer": "William Taylor",
+    "priority": "MEDIUM PRIORITY",
+    "status": "Open",
+    "createdAt": "2024-01-23"
+  },
+  {
+    "id": 1010,
+    "title": "Subscription Cancelled Unexpectedly",
+    "description": "Customer’s subscription was cancelled without request.",
+    "customer": "Sophia Thomas",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "2024-01-24"
+  },
+  {
+    "id": 1011,
+    "title": "Profile Picture Not Uploading",
+    "description": "Customer cannot upload a profile picture on the website.",
+    "customer": "Daniel Harris",
+    "priority": "LOW PRIORITY",
+    "status": "Open",
+    "createdAt": "2024-01-25"
+  },
+  {
+    "id": 1012,
+    "title": "Error on Payment Gateway",
+    "description": "Payment gateway times out after submitting card details.",
+    "customer": "Emma Clark",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "2024-01-26"
+  },
+  {
+    "id": 1013,
+    "title": "Notifications Not Received",
+    "description": "Customer not receiving any order status notifications.",
+    "customer": "Henry Lewis",
+    "priority": "MEDIUM PRIORITY",
+    "status": "Open",
+    "createdAt": "2024-01-27"
+  },
+  {
+    "id": 1014,
+    "title": "Search Function Not Working",
+    "description": "Product search returns no results even for valid items.",
+    "customer": "Grace Walker",
+    "priority": "LOW PRIORITY",
+    "status": "Open",
+    "createdAt": "2024-01-28"
+  },
+  {
+    "id": 1015,
+    "title": "Refund Not Processed",
+    "description": "Customer requested refund 10 days ago but hasn’t received it yet.",
+    "customer": "Benjamin Hall",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "2024-01-29"
+  }
+]
